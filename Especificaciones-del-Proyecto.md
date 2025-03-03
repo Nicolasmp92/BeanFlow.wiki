@@ -72,7 +72,7 @@ La aplicación permitirá gestionar una cafetería optimizando el flujo de traba
 - **Seguridad:** Spring Security con JWT.
 
 ### **🔹 Frontend**
-- **Framework:** Angular o React.
+- **Framework:** Angular.
 - **Consumo de API REST** para interactuar con el backend.
 
 ### **🔹 Infraestructura**
