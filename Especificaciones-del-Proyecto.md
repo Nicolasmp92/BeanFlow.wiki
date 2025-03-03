@@ -18,10 +18,15 @@ La aplicación permitirá gestionar una cafetería optimizando el flujo de traba
 **Funciones del Garzón:**
 - Ingresa **pedidos manuales** de clientes en la mesa o barra.
 - Envía las comandas a **cocina**.
+- Visualiza un **menú con el estado de las mesas** (ocupadas/libres) para gestionar mejor la atención.
+- **Interfaz para pedir ayuda o llamar al garzón** desde la mesa, permitiendo a los clientes solicitar asistencia sin tener que levantar la mano o esperar mucho tiempo.
 
 **Funciones de Caja:**
 - Maneja el **cobro y cierre de ventas**.
 - Genera **boletas o facturas**.
+
+**Extras para la experiencia del cliente:**
+- Se implementará un **tutorial de uso del QR**, explicando los beneficios y cómo utilizarlo para pedir desde la mesa.
 
 ### **🔹 Perfil Cocina**
 **Función principal:** Visualizar y gestionar pedidos en preparación.
@@ -67,11 +72,10 @@ La aplicación permitirá gestionar una cafetería optimizando el flujo de traba
 - **Seguridad:** Spring Security con JWT.
 
 ### **🔹 Frontend**
-- **Framework:** Angular.
+- **Framework:** Angular o React.
 - **Consumo de API REST** para interactuar con el backend.
 
 ### **🔹 Infraestructura**
 - Despliegue en **servidor cloud (Heroku, AWS, DigitalOcean, etc.)**.
 - Base de datos alojada en **RDS (si usa MySQL) o local si usa SQLite**.
-
 ---
