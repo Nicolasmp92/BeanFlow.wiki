@@ -7,10 +7,10 @@ BeanFlow Coffee es un sistema de gestión para cafeterías que permite administr
 
 ## 🔹 Contenido de la Documentación
 - [[Especificaciones del Proyecto](Especificaciones-del-Proyecto)
-- [[Alternativas de Mejora](./Alternativas-de-Mejora)
-- [[API y Endpoints](https://chatgpt.com/g/g-p-67a7dbf697f88191ba5a8b1bc25712a3-cafe-web/c/API-Endpoints)](./API-Endpoints)
-- [[Estructura de la Base de Datos](https://chatgpt.com/g/g-p-67a7dbf697f88191ba5a8b1bc25712a3-cafe-web/c/Base-de-Datos)](./Base-de-Datos)
-- [[Guía para Desarrolladores](https://chatgpt.com/g/g-p-67a7dbf697f88191ba5a8b1bc25712a3-cafe-web/c/Guia-Desarrolladores)](./Guia-Desarrolladores)
+- [[Alternativas de Mejora](Alternativas-de-Mejora-y-Expansión)
+- [[API y Endpoints]
+- [[Estructura de la Base de Datos]
+- [[Guía para Desarrolladores]
 
 ## 🔹 Tecnologías Utilizadas
 - **Backend:** Java con Spring Boot
