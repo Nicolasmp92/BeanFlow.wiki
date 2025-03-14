@@ -14,8 +14,8 @@ BeanFlow Coffee es un sistema de gestión para cafeterías que permite administr
 
 ## 🔹 Tecnologías Utilizadas
 - **Backend:** Java con Spring Boot
-- **Base de Datos:** MySQL o SQLite
-- **Frontend:** Angular o React
+- **Base de Datos:** MySQL
+- **Frontend:** Angular
 - **Seguridad:** Spring Security con JWT
 
 ## 🔹 ¿Cómo Contribuir?
