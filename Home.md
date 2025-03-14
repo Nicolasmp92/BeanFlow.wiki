@@ -1,4 +1,4 @@
-# 📌 Bienvenido a la Documentación de BeanFlow Coffee
+# 📌 Bienvenido a la Documentación de BeanFlow Coffee Manager
 
 Bienvenido a la documentación de **BeanFlow Coffee**, la aplicación diseñada para gestionar una cafetería de manera eficiente. Aquí encontrarás toda la información sobre el desarrollo, funcionalidades y futuras mejoras de la aplicación.
 
